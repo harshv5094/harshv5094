@@ -1,4 +1,4 @@
-# Namaste 🙏
+# नमस्कार. माझ्याकडून तुमच्यासाठी गुलदस्ता 💐
 
 My name is Harsh Vyapari. I'm just a simple computer nerd who loves FOSS and open source.
 
